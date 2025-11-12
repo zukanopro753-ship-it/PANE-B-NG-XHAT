@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MENU FREE FIRE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Khu vực nhập key -->
+  <div id="login-screen">
+    <img src="https://i.imgur.com/C09Drub.jpeg" alt="Avatar" class="avatar">
+    <h2>🔑 Nhập key để vào menu</h2>
+    <input type="text" id="keyInput" placeholder="Nhập key: Phong-..." />
+    <button id="checkKeyBtn">Xác nhận key 🔥</button>
+    <p id="keyStatus"></p>
+  </div>
+
+  <!-- Khu vực menu chính -->
+  <div id="menu-screen" class="hidden">
+    <div class="menu-header">
+      <img src="https://i.imgur.com/C09Drub.jpeg" class="avatar-small">
+      <h2>🎮 MENU CHỨC NĂNG</h2>
+    </div>
+
+    <div class="device-info">
+      <p><b>Tên máy:</b> <span id="deviceName"></span></p>
+      <p><b>Phiên bản:</b> <span id="deviceVersion"></span></p>
+      <p><b>Trạng thái key:</b> <span id="keyState" class="online">ONLINE</span></p>
+      <p><b>Thời gian còn lại:</b> <span id="timeLeft">--:--</span></p>
+    </div>
+
+    <div class="functions">
+      <label><input type="checkbox" data-func="aimbot"> AIMBOT</label>
+      <label><input type="checkbox" data-func="aimlock"> AIMLOCK</label>
+      <label><input type="checkbox" data-func="sensitivity"> SENSITIVITY MAX</label>
+      <label><input type="checkbox" data-func="norecoil"> NORECOIL</label>
+      <label><input type="checkbox" data-func="pixlodau"> PIX LỐ ĐẦU</label>
+      <label><input type="checkbox" data-func="headtrick"> HEAD TRICK</label>
+      <label><input type="checkbox" data-func="aimmp40"> AIM MP40</label>
+      <label><input type="checkbox" data-func="aimm1887"> AIM M1887</label>
+    </div>
+
+    <div class="menu-buttons">
+      <button id="openFF">Mở Free Fire 🎯</button>
+      <button id="logout">Đăng xuất key ❌</button>
+    </div>
+  </div>
+
+  <!-- Bong bóng chat nổi -->
+  <div id="chat-bubble">
+    <img src="https://i.imgur.com/C09Drub.jpeg" alt="Admin" class="chat-avatar">
+  </div>
+
+  <!-- Cửa sổ chat nổi -->
+  <div id="chat-box">
+    <div class="chat-header">
+      <span>💬 Hỗ trợ Admin</span>
+      <button id="close-chat">×</button>
+    </div>
+    <div class="chat-body">
+      <p>Xin chào 👋 Cần hỗ trợ key hoặc chức năng?</p>
+      <p><a href="https://zalo.me" target="_blank">👉 Liên hệ Admin qua Zalo</a></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
